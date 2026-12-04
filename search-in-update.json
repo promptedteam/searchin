@@ -1,7 +1,8 @@
 {
-  "latestVersion": "3.1.12",
-  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.12/SEARCH-IN-3.1.12-Setup.exe",
-  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.12",
-  "sha256": "7EB3E34DE3914396B936120B59D88813347AC8EC432188DB6B2BFF1A7C6A5263",
-  "releaseNotes": "SEARCH-IN 3.1.12: improved installation and upgrade reliability, consolidated application entries and shortcuts, protected local settings and index backups, and built-in Word-to-PDF conversion (Microsoft Word required). Back up important settings before upgrading. Download and installation require your confirmation."
+  "latestVersion": "3.1.13",
+  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.13/SEARCH-IN-3.1.13-Setup.exe",
+  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.13",
+  "sha256": "FE64EA097E7F1DAF8BDDD137FB5EEB221995AD59BCA853E7153ADD7899E359CD",
+  "installerSize": 63492716,
+  "releaseNotes": "SEARCH-IN 3.1.13: reliable automatic and manual update checks, clear update status and connection-error feedback, improved All Files preview visibility on smaller windows, and clearer missing-file recovery. Installation and Word-to-PDF improvements are retained. Download and installation require your confirmation."
 }
