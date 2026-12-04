@@ -1,7 +1,7 @@
 {
-  "latestVersion": "3.1.11",
-  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.11/SEARCH-IN-3.1.11-Setup.exe",
-  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.11",
-  "sha256": "E66CCE153AA5A46735A84A70C50D0D335E1041F54CBC7CAE91DDCC95985DCF07",
-  "releaseNotes": "SEARCH-IN 3.1.11: faster offline setup without AI downloads; optional WebView2 runs in the background. New workspace, In-File/OCR, local Smart Search and the All Files connection fix. Major-version upgrade: back up settings/indexes first. Older 1.x/2.x data is preserved but is not automatically imported into the new workspace. Download and installation require your confirmation."
+  "latestVersion": "3.1.12",
+  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.12/SEARCH-IN-3.1.12-Setup.exe",
+  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.12",
+  "sha256": "7EB3E34DE3914396B936120B59D88813347AC8EC432188DB6B2BFF1A7C6A5263",
+  "releaseNotes": "SEARCH-IN 3.1.12: improved installation and upgrade reliability, consolidated application entries and shortcuts, protected local settings and index backups, and built-in Word-to-PDF conversion (Microsoft Word required). Back up important settings before upgrading. Download and installation require your confirmation."
 }
