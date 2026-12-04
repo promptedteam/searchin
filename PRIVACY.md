@@ -6,7 +6,9 @@ SEARCH-IN is a local-first Windows search application, formerly LOCALOCR.
 
 Filename catalogs, extracted document text, content-index databases, indexing progress, bookmarks, directory scopes, and previews remain on the computer. The application has no telemetry, analytics, or advertising client.
 
-SEARCH-IN configuration and Windows-account-protected API credentials persist under `%LOCALAPPDATA%\SEARCH-IN\Config`, independently of the installed binaries. Existing v2 indexes and bookmarks retain their established state location. Portable working data is under the extracted `Data\User` folder; API configuration still uses the stable per-user configuration directory.
+The 3.x workspace keeps its local UI data beside the application in `data`, and its backend configuration and indexes under `backend\Data`. Portable copies carry that local data with their folder. API credentials are protected for the Windows account. Do not upload your installed or populated portable folder as a release: it can contain private settings and indexes.
+
+Older 1.x/2.x configuration, indexes and bookmarks retain their established locations, including `%LOCALAPPDATA%\SEARCH-IN\Config` and the existing state directory. The new workspace does not silently delete or automatically import that data.
 
 ## Update Requests
 
@@ -14,7 +16,7 @@ SEARCH-IN 2.1.0.103 and later check the public GitHub distribution channel over 
 
 Only after the user opens the updater and chooses Download does SEARCH-IN retrieve Setup, show progress, verify SHA-256, and ask before launching it. Requests include standard connection information such as IP address and user agent. They do not include document contents, names, paths, search terms, or index data.
 
-The legacy `update.json` channel is reserved for LOCALOCR 1.x and is kept separate from SEARCH-IN. Earlier local SEARCH-IN builds disabled online update checks and need a one-time manual installation of the public release.
+The `search-in-update.json` and legacy `update.json` compatibility channels announce the current SEARCH-IN installer, with its SHA-256, so update-enabled older public builds can discover the new workspace. They do not silently install it or import old data. Earlier local builds with online checks compiled out still need a one-time manual installation.
 
 ## Optional AI OCR
 

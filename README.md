@@ -10,9 +10,9 @@
 [![Downloads](https://img.shields.io/github/downloads/promptedteam/searchin/total?style=flat-square&color=fb923c)](https://github.com/promptedteam/searchin/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-37383c?style=flat-square)
 
-**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.10/SEARCH-IN-3.1.10-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.10/SEARCH-IN-3.1.10-Portable.exe)**
+**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.11/SEARCH-IN-3.1.11-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.11/SEARCH-IN-3.1.11-Portable.exe)**
 
-[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.10)
+[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.11)
 
 </div>
 
@@ -34,7 +34,11 @@ Keep your folders and ongoing tasks in tabs. Search names, find words inside ind
 
 Smart Search needs a supported model and an index. Scans need readable text or OCR first. Protected, offline, and unsupported files may be unavailable. Advanced document layouts and individual preview formats have limits.
 
-## New In 3.1.10
+## New In 3.1.11
+
+Setup installs offline without downloading an AI model or waiting for Microsoft WebView2. Full-preview support is an optional background download, unchecked by default; basic previews remain available without it. Extraction uses a faster compression profile. Clean-Windows verification uses a disposable Sandbox with networking disabled.
+
+The old app's compatibility feeds now announce the current release with the exact installer SHA-256, so update-enabled public 1.x/2.x builds can discover and download it through their existing updater. Early local-only builds with online checks compiled out still need one manual installation.
 
 Fixes All Files reporting **“Access to the path is denied”** when the filename helper and desktop run at different elevation levels for the same Windows account. The helper remains limited to that account and Local System, with network logons denied. Document permissions are not changed and existing indexes are not reset.
 
@@ -44,23 +48,23 @@ Both packages were checked by extraction and payload checksums. The old connecti
 
 | Download | How to use it |
 | --- | --- |
-| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.10/SEARCH-IN-3.1.10-Setup.exe) | Recommended for normal installation. The app and shortcuts are named SEARCH-IN. Registered 3.x settings and indexes are retained. |
-| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.10/SEARCH-IN-3.1.10-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. No uninstall entry, shortcuts, service, or default-app registration is created by extraction. |
+| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.11/SEARCH-IN-3.1.11-Setup.exe) | Recommended for normal installation. The app and shortcuts are named SEARCH-IN. Registered 3.x settings and indexes are retained. |
+| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.11/SEARCH-IN-3.1.11-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. No uninstall entry, shortcuts, service, or default-app registration is created by extraction. |
 
-Windows 10/11 x64. The backend includes its .NET runtime. Full document previews use Microsoft Edge WebView2; Setup offers the Microsoft bootstrapper if needed. Portable includes that bootstrapper under backend/Prerequisites for separate, explicit installation. Downloading the runtime requires internet.
+Windows 10/11 x64, build 17763 or later. The backend includes its .NET runtime. Full previews use Microsoft Edge WebView2; Setup offers an optional background download, off by default. You can choose Enable full preview in the app later. Portable includes the Microsoft bootstrapper under backend/Prerequisites for explicit installation. Only this optional runtime download requires internet; the app itself installs offline.
 
-The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.10/SHA256SUMS.txt):
+The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.11/SHA256SUMS.txt):
 
 ```powershell
-Get-FileHash .\SEARCH-IN-3.1.10-Setup.exe -Algorithm SHA256
-Get-FileHash .\SEARCH-IN-3.1.10-Portable.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.11-Setup.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.11-Portable.exe -Algorithm SHA256
 ```
 
-Back up your settings and indexes before a major-version change. Data from the older 2.x application is not automatically migrated. Its legacy update feed remains unchanged; install this major version manually. [Earlier releases](https://github.com/promptedteam/searchin/releases) remain available.
+Back up your settings and indexes before a major-version change. Older 1.x/2.x data is preserved in its original location but is not automatically imported into the new workspace. Existing registered 3.x settings and indexes are retained. Update-enabled older public builds can use Check for Updates; builds with checks compiled out need one manual installation. [Earlier releases](https://github.com/promptedteam/searchin/releases) remain available.
 
 ## Four New One-Minute Walkthroughs
 
-Click a preview to watch on the website, with English captions and a transcript. These recordings use the real 3.1.9 interface, unchanged by the 3.1.10 connection fix, and fictional everyday documents. They are paced demonstrations, not speed benchmarks. No cloud OCR request is made.
+Click a preview to watch on the website, with English captions and a transcript. These recordings use the real 3.1.9 interface, unchanged by later connection and installer fixes, and fictional everyday documents. They are paced demonstrations, not speed benchmarks. No cloud OCR request is made.
 
 | One workspace, fewer app switches | Make documents searchable |
 | --- | --- |
@@ -78,4 +82,4 @@ This repository contains public documentation, website assets, approved demonstr
 
 ---
 
-SEARCH-IN 3.1.10 · By promptedteam · Formerly LOCALOCR
+SEARCH-IN 3.1.11 · By promptedteam · Formerly LOCALOCR

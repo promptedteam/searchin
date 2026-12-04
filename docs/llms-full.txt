@@ -1,6 +1,6 @@
 # SEARCH-IN
 
-Windows 10/11 x64 desktop file search. Current public release: 3.1.10.
+Windows 10/11 x64 desktop file search. Current public release: 3.1.11.
 
 - Files: names and paths across connected drives.
 - In-File: extracted document text and OCR.
