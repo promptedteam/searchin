@@ -1,43 +1,27 @@
 1
-00:00:00,000 --> 00:00:03,753
-Build the content index before In-File search
+00:00:00,000 --> 00:00:05,720
+Search Index brings Files, OCR and Smart Search controls together.
 
 2
-00:00:03,753 --> 00:00:07,907
-Tools > Open Content Indexer
+00:00:05,720 --> 00:00:13,682
+Choose exactly which folders or drives the text index should read.
 
 3
-00:00:07,907 --> 00:00:12,642
-Check the folder. Change selects another scope.
+00:00:13,682 --> 00:00:21,427
+Tune local workers and batch delay in Indexer settings.
 
 4
-00:00:12,642 --> 00:00:19,936
-Start: extract text locally first
+00:00:21,427 --> 00:00:32,085
+Local extraction reads the selected demo folder, not the entire PC.
 
 5
-00:00:19,936 --> 00:00:29,024
-Searchable and AI Pending update as files are read
+00:00:32,085 --> 00:00:39,756
+Searchable and pending-OCR counts show what is ready.
 
 6
-00:00:29,024 --> 00:00:36,104
-Only files still needing text enter AI Pending
+00:00:39,756 --> 00:00:48,596
+AI OCR is optional. Review the provider and files before any upload.
 
 7
-00:00:36,104 --> 00:00:40,996
-Optional: choose a vision-capable AI provider
-
-8
-00:00:40,996 --> 00:00:43,295
-Add your own API key. This demo key is invalid.
-
-9
-00:00:43,295 --> 00:00:48,999
-Add key
-
-10
-00:00:48,999 --> 00:00:53,635
-Save stores encrypted credentials locally
-
-11
-00:00:53,635 --> 00:01:00,000
-AI OCR sends pending files only after your approval
+00:00:48,596 --> 00:01:00,000
+No cloud OCR request is made in this recording. Your own settings stay separate.

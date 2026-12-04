@@ -1,13 +1,12 @@
-First index and optional AI
+SEARCH-IN 3.1.9 / Make documents searchable
 
-00s  Build the content index before In-File search
-03s  Tools > Open Content Indexer
-07s  Check the folder. Change selects another scope.
-12s  Start: extract text locally first
-19s  Searchable and AI Pending update as files are read
-29s  Only files still needing text enter AI Pending
-36s  Optional: choose a vision-capable AI provider
-40s  Add your own API key. This demo key is invalid.
-43s  Add key
-48s  Save stores encrypted credentials locally
-53s  AI OCR sends pending files only after your approval
+1920 x 1080. Silent, captioned, paced instruction using fictional everyday files.
+Real app windows only. No desktop capture, cloud OCR request, or speed benchmark.
+
+00:00:00  Search Index brings Files, OCR and Smart Search controls together.
+00:00:05  Choose exactly which folders or drives the text index should read.
+00:00:13  Tune local workers and batch delay in Indexer settings.
+00:00:21  Local extraction reads the selected demo folder, not the entire PC.
+00:00:32  Searchable and pending-OCR counts show what is ready.
+00:00:39  AI OCR is optional. Review the provider and files before any upload.
+00:00:48  No cloud OCR request is made in this recording. Your own settings stay separate.

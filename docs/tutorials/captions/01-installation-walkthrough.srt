@@ -1,35 +1,27 @@
 1
-00:00:00,000 --> 00:00:05,006
-Setup walkthrough: prepare a new PC
+00:00:00,000 --> 00:00:06,173
+One workspace for your files, document previews and ongoing tasks.
 
 2
-00:00:05,006 --> 00:00:13,005
-Missing .NET? Choose Download
+00:00:06,173 --> 00:00:12,360
+Select a document to preview it without leaving your folder.
 
 3
-00:00:13,005 --> 00:00:18,156
-Then Install the Desktop Runtime
+00:00:12,360 --> 00:00:20,676
+Open another folder in a tab. Your earlier work stays in place.
 
 4
-00:00:18,156 --> 00:00:22,994
-Offline PC? Bring both Microsoft runtime installers first.
+00:00:20,676 --> 00:00:26,697
+PDF pages and document controls stay beside the file list.
 
 5
-00:00:22,994 --> 00:00:27,982
-Continue when the runtime is ready
+00:00:26,697 --> 00:00:35,936
+Spreadsheets use a readable grid with sheet navigation.
 
 6
-00:00:27,982 --> 00:00:38,998
-Install WebView2 for the new previewer
+00:00:35,936 --> 00:00:42,402
+Favorites keep frequently used folders one click away.
 
 7
-00:00:38,998 --> 00:00:45,002
-Next: choose where SEARCH-IN is installed
-
-8
-00:00:45,002 --> 00:00:53,997
-Install SEARCH-IN after both prerequisites
-
-9
-00:00:53,997 --> 00:01:00,000
-Finish, then open the Content Indexer
+00:00:42,402 --> 00:01:00,000
+Files, In-File, Smart Search and Search Index are always close by.

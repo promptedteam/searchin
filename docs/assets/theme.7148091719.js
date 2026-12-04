@@ -1,0 +1,1 @@
+try{const t=localStorage.getItem("search-in-appearance"),e=["system","light","dark"].includes(t)?t:"system";document.documentElement.dataset.theme=e==="system"?matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light":e,document.documentElement.dataset.appearance=e}catch{}

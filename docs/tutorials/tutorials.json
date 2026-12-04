@@ -1,86 +1,55 @@
 {
+  "appVersion": "3.1.9",
+  "resolution": "1920x1080",
+  "audio": "silent",
+  "fictionalFiles": true,
+  "desktopCaptured": false,
+  "cloudOcrRequests": 0,
+  "benchmark": false,
   "chapters": [
     {
       "id": "01-installation-walkthrough",
-      "title": "Install SEARCH-IN",
+      "title": "One workspace, fewer app switches",
       "seconds": 60,
-      "kind": "clearly labeled setup walkthrough; runtime states simulated; real GitHub download added after publishing"
+      "width": 1920,
+      "height": 1080,
+      "fps": 15,
+      "nativeSampleFps": 5,
+      "sha256": "0e2b9d6a1894da3d82da6015470a0a9cd496c6489547be6c484cab74f40c7ca4",
+      "fullDecodePassed": true
     },
     {
       "id": "02-first-index-and-ai",
-      "title": "First index and optional AI",
+      "title": "Make documents searchable",
       "seconds": 60,
-      "kind": "live local indexing; invalid demo key only; no AI request"
+      "width": 1920,
+      "height": 1080,
+      "fps": 15,
+      "nativeSampleFps": 5,
+      "sha256": "6bf4ff641f7a168bc57acaf4ab974a7f87a57db144e1b240a1d54747de9f5cad",
+      "fullDecodePassed": true
     },
     {
       "id": "03-files-and-folders",
-      "title": "Find files and choose folders",
+      "title": "Find and filter without losing your place",
       "seconds": 60,
-      "kind": "live filename filtering, folder scope and scrolling"
+      "width": 1920,
+      "height": 1080,
+      "fps": 15,
+      "nativeSampleFps": 5,
+      "sha256": "d405f376c09d6fc55ff5a3a77bd4c97c3436b23832f985ff8108777d85b887a1",
+      "fullDecodePassed": true
     },
     {
       "id": "04-in-file-and-preview",
-      "title": "Search inside files and navigate matches",
+      "title": "Find what filenames miss",
       "seconds": 60,
-      "kind": "live FTS search, PDF matches and preview scrolling"
+      "width": 1920,
+      "height": 1080,
+      "fps": 15,
+      "nativeSampleFps": 5,
+      "sha256": "20f9de49aced90a2e6971aecf94bd567a9376457d1b3f60b8a36d002c974b2e3",
+      "fullDecodePassed": true
     }
-  ],
-  "verification": [
-    {
-      "id": "01-installation-walkthrough",
-      "decodedFrames": 1800,
-      "seconds": 60,
-      "width": 1920,
-      "height": 1080,
-      "fps": 30,
-      "sampledPrivacyFrames": 60,
-      "maxSampleTimingDriftSeconds": 1.151,
-      "continuousNativeCapture": true,
-      "desktopCaptured": false,
-      "sha256": "edf2056a3733055a428d2965bf94b38aa839ac8a8133babd121f3b196c86d761"
-    },
-    {
-      "id": "02-first-index-and-ai",
-      "decodedFrames": 1800,
-      "seconds": 60,
-      "width": 1920,
-      "height": 1080,
-      "fps": 30,
-      "sampledPrivacyFrames": 60,
-      "maxSampleTimingDriftSeconds": 2.191,
-      "continuousNativeCapture": true,
-      "desktopCaptured": false,
-      "sha256": "c0b8ff07fde1186544085f9d9f2255e7a4d56351315605de22c745952dd8ba11"
-    },
-    {
-      "id": "03-files-and-folders",
-      "decodedFrames": 1800,
-      "seconds": 60,
-      "width": 1920,
-      "height": 1080,
-      "fps": 30,
-      "sampledPrivacyFrames": 60,
-      "maxSampleTimingDriftSeconds": 1.371,
-      "continuousNativeCapture": true,
-      "desktopCaptured": false,
-      "sha256": "912c200319add94a05ae135bd5e10df270e411e473e4ccd6137e223ee51317b2"
-    },
-    {
-      "id": "04-in-file-and-preview",
-      "decodedFrames": 1800,
-      "seconds": 60,
-      "width": 1920,
-      "height": 1080,
-      "fps": 30,
-      "sampledPrivacyFrames": 60,
-      "maxSampleTimingDriftSeconds": 0.484,
-      "continuousNativeCapture": true,
-      "desktopCaptured": false,
-      "sha256": "70050765373c5b697d6d705de18c9cb73be22a942d17951299b0341637c98dce"
-    }
-  ],
-  "nativeResolution": "1920x1080",
-  "audio": false,
-  "setupWalkthroughSimulated": true,
-  "githubDownloadPendingPublication": true
+  ]
 }

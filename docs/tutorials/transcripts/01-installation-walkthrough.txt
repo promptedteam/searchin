@@ -1,11 +1,12 @@
-Install SEARCH-IN
+SEARCH-IN 3.1.9 / One workspace, fewer app switches
 
-00s  Setup walkthrough: prepare a new PC
-05s  Missing .NET? Choose Download
-13s  Then Install the Desktop Runtime
-18s  Offline PC? Bring both Microsoft runtime installers first.
-22s  Continue when the runtime is ready
-27s  Install WebView2 for the new previewer
-38s  Next: choose where SEARCH-IN is installed
-45s  Install SEARCH-IN after both prerequisites
-53s  Finish, then open the Content Indexer
+1920 x 1080. Silent, captioned, paced instruction using fictional everyday files.
+Real app windows only. No desktop capture, cloud OCR request, or speed benchmark.
+
+00:00:00  One workspace for your files, document previews and ongoing tasks.
+00:00:06  Select a document to preview it without leaving your folder.
+00:00:12  Open another folder in a tab. Your earlier work stays in place.
+00:00:20  PDF pages and document controls stay beside the file list.
+00:00:26  Spreadsheets use a readable grid with sheet navigation.
+00:00:35  Favorites keep frequently used folders one click away.
+00:00:42  Files, In-File, Smart Search and Search Index are always close by.

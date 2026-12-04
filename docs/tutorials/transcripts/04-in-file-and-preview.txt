@@ -1,11 +1,13 @@
-Search inside files and navigate matches
+SEARCH-IN 3.1.9 / Find what filenames miss
 
-00s  In-File searches indexed document text
-03s  Type text that appears inside the document
-10s  Read Match snippets to identify the right result
-19s  The preview highlights visible matches
-26s  Use the find arrows to move between matches
-37s  Scroll or change pages without opening the source
-43s  Use a distinctive phrase for fewer results
-52s  Text and documents share the same preview pane
-56s  Files finds the name. In-File finds the content.
+1920 x 1080. Silent, captioned, paced instruction using fictional everyday files.
+Real app windows only. No desktop capture, cloud OCR request, or speed benchmark.
+
+00:00:00  Fictional tutorial files. Real SEARCH-IN 3.1.9 interface.
+00:00:00  In-File searches extracted document text and existing OCR text.
+00:00:05  Forgot the filename? Find the word budget inside indexed documents.
+00:00:17  Launch Plan matches by its contents, not by its filename.
+00:00:29  Preview the original document beside its matching text.
+00:00:38  Preview and highlight the same word in a PDF, in the same workspace.
+00:00:49  Original files remain unchanged. This recording uses only fictional documents.
+00:00:55  Local text indexing and optional AI OCR are managed in Search Index.

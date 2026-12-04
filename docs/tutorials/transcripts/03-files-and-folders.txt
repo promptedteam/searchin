@@ -1,13 +1,12 @@
-Find files and choose folders
+SEARCH-IN 3.1.9 / Find and filter without losing your place
 
-00s  Files searches names and paths
-01s  Type part of a filename
-09s  Or narrow by extension: .pdf
-16s  Select once to preview the file
-22s  Filters can restrict the file type
-27s  File > Open Directory limits the search location
-33s  This is a fictional demo folder
-38s  Clear restores the broader search scope
-43s  Match Path includes folder names in the search
-50s  Scroll results without opening each file
-57s  Preview first; open only the file you need
+1920 x 1080. Silent, captioned, paced instruction using fictional everyday files.
+Real app windows only. No desktop capture, cloud OCR request, or speed benchmark.
+
+00:00:00  Filename search can stay within a folder and its subfolders.
+00:00:03  Find planning documents by name, without opening every folder.
+00:00:13  Inspect the document without opening a separate editing app.
+00:00:22  Filters let you choose the search scope, file type, size and date.
+00:00:32  The filters are separate from the search box. Escape closes the menus.
+00:00:41  Change the result layout without losing the current query.
+00:00:49  Return to Details to compare names and locations.

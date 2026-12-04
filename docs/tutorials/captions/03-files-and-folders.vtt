@@ -1,34 +1,29 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:01.876
-Files searches names and paths
+1
+00:00:00.000 --> 00:00:03.200
+Filename search can stay within a folder and its subfolders.
 
-00:00:01.876 --> 00:00:09.999
-Type part of a filename
+2
+00:00:03.200 --> 00:00:13.000
+Find planning documents by name, without opening every folder.
 
-00:00:09.999 --> 00:00:16.419
-Or narrow by extension: .pdf
+3
+00:00:13.000 --> 00:00:22.400
+Inspect the document without opening a separate editing app.
 
-00:00:16.419 --> 00:00:22.473
-Select once to preview the file
+4
+00:00:22.400 --> 00:00:32.600
+Filters let you choose the search scope, file type, size and date.
 
-00:00:22.473 --> 00:00:27.991
-Filters can restrict the file type
+5
+00:00:32.600 --> 00:00:41.200
+The filters are separate from the search box. Escape closes the menus.
 
-00:00:27.991 --> 00:00:33.145
-File > Open Directory limits the search location
+6
+00:00:41.200 --> 00:00:49.400
+Change the result layout without losing the current query.
 
-00:00:33.145 --> 00:00:38.998
-This is a fictional demo folder
-
-00:00:38.998 --> 00:00:43.983
-Clear restores the broader search scope
-
-00:00:43.983 --> 00:00:50.998
-Match Path includes folder names in the search
-
-00:00:50.998 --> 00:00:57.766
-Scroll results without opening each file
-
-00:00:57.766 --> 00:01:00.000
-Preview first; open only the file you need
+7
+00:00:49.400 --> 00:01:00.000
+Return to Details to compare names and locations.

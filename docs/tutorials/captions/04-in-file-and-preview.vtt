@@ -1,28 +1,33 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.775
-In-File searches indexed document text
+1
+00:00:00.000 --> 00:00:00.200
+Fictional tutorial files. Real SEARCH-IN 3.1.9 interface.
 
-00:00:03.775 --> 00:00:10.998
-Type text that appears inside the document
+2
+00:00:00.200 --> 00:00:05.600
+In-File searches extracted document text and existing OCR text.
 
-00:00:10.998 --> 00:00:19.712
-Read Match snippets to identify the right result
+3
+00:00:05.600 --> 00:00:17.800
+Forgot the filename? Find the word budget inside indexed documents.
 
-00:00:19.712 --> 00:00:26.018
-The preview highlights visible matches
+4
+00:00:17.800 --> 00:00:29.600
+Launch Plan matches by its contents, not by its filename.
 
-00:00:26.018 --> 00:00:37.998
-Use the find arrows to move between matches
+5
+00:00:29.600 --> 00:00:38.600
+Preview the original document beside its matching text.
 
-00:00:37.998 --> 00:00:43.999
-Scroll or change pages without opening the source
+6
+00:00:38.600 --> 00:00:49.600
+Preview and highlight the same word in a PDF, in the same workspace.
 
-00:00:43.999 --> 00:00:52.400
-Use a distinctive phrase for fewer results
+7
+00:00:49.600 --> 00:00:55.600
+Original files remain unchanged. This recording uses only fictional documents.
 
-00:00:52.400 --> 00:00:56.999
-Text and documents share the same preview pane
-
-00:00:56.999 --> 00:01:00.000
-Files finds the name. In-File finds the content.
+8
+00:00:55.600 --> 00:01:00.000
+Local text indexing and optional AI OCR are managed in Search Index.
