@@ -14,6 +14,8 @@
 
 [Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.11)
 
+<a href="https://github.com/promptedteam/searchin/stargazers"><img alt="Star SEARCH-IN on GitHub" src="https://img.shields.io/github/stars/promptedteam/searchin?style=for-the-badge&logo=github&label=STAR%20SEARCH-IN&color=20a464&labelColor=1b2430&cacheSeconds=300"></a>
+
 </div>
 
 [![Real SEARCH-IN workspace with matching document text and a highlighted preview](docs/assets/screens/infile-1440.webp)](https://searchin.pages.dev/)
@@ -64,13 +66,60 @@ Back up your settings and indexes before a major-version change. Older 1.x/2.x d
 
 ## Four New One-Minute Walkthroughs
 
-Click a preview to watch on the website, with English captions and a transcript. These recordings use the real 3.1.9 interface, unchanged by later connection and installer fixes, and fictional everyday documents. They are paced demonstrations, not speed benchmarks. No cloud OCR request is made.
+**Play all four videos directly here on GitHub.** Use full screen for the clearest application text. The recordings are silent; English captions and transcripts are available on the [tutorial website](https://searchin.pages.dev/guides/).
 
-| One workspace, fewer app switches | Make documents searchable |
-| --- | --- |
-| [![Folders, tabs, and document previews](docs/tutorials/posters/01-installation-walkthrough.webp)](https://searchin.pages.dev/guides/#01-installation-walkthrough) | [![Local text indexing and optional OCR](docs/tutorials/posters/02-first-index-and-ai.webp)](https://searchin.pages.dev/guides/#02-first-index-and-ai) |
-| **Find and filter without losing your place** | **Find what filenames miss** |
-| [![Filename search and filters](docs/tutorials/posters/03-files-and-folders.webp)](https://searchin.pages.dev/guides/#03-files-and-folders) | [![In-File matches and highlighted previews](docs/tutorials/posters/04-in-file-and-preview.webp)](https://searchin.pages.dev/guides/#04-in-file-and-preview) |
+These recordings use the real 3.1.9 interface, unchanged by later connection and installer fixes, and fictional everyday documents. They are paced demonstrations, not speed benchmarks. No cloud OCR request is made.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### One Workspace, Fewer App Switches
+
+https://github.com/user-attachments/assets/5adfa2c2-2dad-40cc-a16c-5dcd15d8dc80
+
+**1 minute.** Browse folders, keep tasks in tabs, and preview documents beside your files.
+
+[Captions and transcript](https://searchin.pages.dev/guides/#01-installation-walkthrough)
+
+</td>
+<td width="50%" valign="top">
+
+### Make Documents Searchable
+
+https://github.com/user-attachments/assets/d139adc7-6c3e-4d29-9926-80e0cb89b7d8
+
+**1 minute.** Choose locations, extract text locally, and review optional AI OCR before uploading.
+
+[Captions and transcript](https://searchin.pages.dev/guides/#02-first-index-and-ai)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Find And Filter Without Losing Your Place
+
+https://github.com/user-attachments/assets/3d78105c-980a-44f1-ada4-bfcde6357416
+
+**1 minute.** Search names across your PC, narrow results with filters, and keep the preview alongside them.
+
+[Captions and transcript](https://searchin.pages.dev/guides/#03-files-and-folders)
+
+</td>
+<td width="50%" valign="top">
+
+### Find What Filenames Miss
+
+https://github.com/user-attachments/assets/9099fad9-cd91-4f6c-830e-fa6d1c6ef23d
+
+**1 minute.** Search indexed document text, read matching excerpts, and inspect highlighted previews.
+
+[Captions and transcript](https://searchin.pages.dev/guides/#04-in-file-and-preview)
+
+</td>
+</tr>
+</table>
 
 ## Privacy And Distribution
 
