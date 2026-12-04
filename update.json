@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.1.13",
-  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.13/SEARCH-IN-3.1.13-Setup.exe",
-  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.13",
-  "sha256": "FE64EA097E7F1DAF8BDDD137FB5EEB221995AD59BCA853E7153ADD7899E359CD",
-  "installerSize": 63492716,
-  "releaseNotes": "SEARCH-IN 3.1.13: reliable automatic and manual update checks, clear update status and connection-error feedback, improved All Files preview visibility on smaller windows, and clearer missing-file recovery. Installation and Word-to-PDF improvements are retained. Download and installation require your confirmation."
+  "latestVersion": "3.1.14",
+  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.14/SEARCH-IN-3.1.14-Setup.exe",
+  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.14",
+  "sha256": "27E56FCB5D765E60831C5663B1D79C974F409A76529E9314EEEEE7A6E7904286",
+  "installerSize": 63496944,
+  "releaseNotes": "SEARCH-IN 3.1.14: maintenance release retaining the update-check, preview and installation improvements from 3.1.13. Existing settings and index formats are unchanged. Download and installation require your confirmation."
 }

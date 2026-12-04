@@ -10,9 +10,9 @@
 [![Downloads](https://img.shields.io/github/downloads/promptedteam/searchin/total?style=flat-square&color=fb923c)](https://github.com/promptedteam/searchin/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-37383c?style=flat-square)
 
-**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.13/SEARCH-IN-3.1.13-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.13/SEARCH-IN-3.1.13-Portable.exe)**
+**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.14/SEARCH-IN-3.1.14-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.14/SEARCH-IN-3.1.14-Portable.exe)**
 
-[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.13)
+[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.14)
 
 <a href="https://github.com/promptedteam/searchin/stargazers"><img alt="Star SEARCH-IN on GitHub" src="https://img.shields.io/github/stars/promptedteam/searchin?style=for-the-badge&logo=github&label=STAR%20SEARCH-IN&color=20a464&labelColor=1b2430&cacheSeconds=300"></a>
 
@@ -37,14 +37,13 @@ Keep your folders and ongoing tasks in tabs. Search names, find words inside ind
 
 Smart Search needs a supported model and an index. Scans need readable text or OCR first. Protected, offline, and unsupported files may be unavailable. Advanced document layouts and individual preview formats have limits.
 
-## New In 3.1.13
+## Version 3.1.14
 
-- Restored automatic update notifications and reliable manual checks.
-- Added clear checking, update-available, up-to-date, and connection-error feedback.
-- Improved update discovery when GitHub's release API is unavailable.
-- Kept All Files previews visible on smaller windows, with horizontally scrollable result columns.
-- Added clearer recovery guidance for missing files and unavailable previews.
-- Retained installation, data-preservation, and built-in Word-to-PDF improvements from 3.1.12.
+This maintenance release retains the update-check, preview and installation improvements from 3.1.13. Existing settings and index formats are unchanged.
+
+- Clear automatic update notifications and manual update-check results.
+- All Files previews on smaller windows and guidance for unavailable files.
+- Offline installation, local-data preservation, and built-in Word-to-PDF conversion.
 
 File-access reliability improvements for All Files are included. Document permissions remain unchanged.
 
@@ -52,16 +51,16 @@ File-access reliability improvements for All Files are included. Document permis
 
 | Download | How to use it |
 | --- | --- |
-| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.13/SEARCH-IN-3.1.13-Setup.exe) | Recommended for installation and updates. The app and shortcuts are named SEARCH-IN. Administrator approval may be required to replace a system-wide installation. |
-| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.13/SEARCH-IN-3.1.13-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. Portable extraction does not upgrade an installed copy or create shortcuts. |
+| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.14/SEARCH-IN-3.1.14-Setup.exe) | Recommended for installation and updates. The app and shortcuts are named SEARCH-IN. Administrator approval may be required to replace a system-wide installation. |
+| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.14/SEARCH-IN-3.1.14-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. Portable extraction does not upgrade an installed copy or create shortcuts. |
 
 Windows 10/11 x64, build 17763 or later. The backend includes its .NET runtime. Full previews use Microsoft Edge WebView2; Setup offers an optional background download, off by default. You can choose Enable full preview in the app later. Portable includes the Microsoft bootstrapper under backend/Prerequisites for explicit installation. Only this optional runtime download requires internet; the app itself installs offline.
 
-The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.13/SHA256SUMS.txt):
+The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.14/SHA256SUMS.txt):
 
 ```powershell
-Get-FileHash .\SEARCH-IN-3.1.13-Setup.exe -Algorithm SHA256
-Get-FileHash .\SEARCH-IN-3.1.13-Portable.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.14-Setup.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.14-Portable.exe -Algorithm SHA256
 ```
 
 Back up important settings before upgrading. Existing workspace records take precedence when combining indexes; previous settings and index snapshots are retained under `backend\Data\UpgradeBackup`. Use **Check for Updates** for supported installed versions, or download Setup manually. [Earlier releases](https://github.com/promptedteam/searchin/releases) remain available.
@@ -135,4 +134,4 @@ This repository contains public documentation, website assets, approved demonstr
 
 ---
 
-SEARCH-IN 3.1.13 · By promptedteam · Formerly LOCALOCR
+SEARCH-IN 3.1.14 · By promptedteam · Formerly LOCALOCR
