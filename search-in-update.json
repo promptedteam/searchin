@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.1.14",
-  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.14/SEARCH-IN-3.1.14-Setup.exe",
-  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.14",
-  "sha256": "27E56FCB5D765E60831C5663B1D79C974F409A76529E9314EEEEE7A6E7904286",
-  "installerSize": 63496944,
-  "releaseNotes": "SEARCH-IN 3.1.14: maintenance release retaining the update-check, preview and installation improvements from 3.1.13. Existing settings and index formats are unchanged. Download and installation require your confirmation."
+  "latestVersion": "3.1.15",
+  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.15/SEARCH-IN-3.1.15-Setup.exe",
+  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.15",
+  "sha256": "5FD55F1D18F86EE01C4DDF490C4E545FE804397CE5EEC5D01BF67633ECF5CA0D",
+  "installerSize": 63481413,
+  "releaseNotes": "SEARCH-IN 3.1.15: improved multi-monitor placement for Search Index and its settings. Reopening the indexer follows the launching main window and respects the display work area. Existing settings and index formats are unchanged."
 }
