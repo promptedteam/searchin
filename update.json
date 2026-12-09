@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.1.16.1",
-  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Setup.exe",
-  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.16.1",
-  "sha256": "7D60575B2902144EDACCDADD842A3A26031B21F9F225D6B47D4AEBE418ADBF02",
-  "installerSize": 37407140,
-  "releaseNotes": "SEARCH-IN 3.1.16.1: new offline batch image conversion with 19 output formats including AVIF, JPEG XL, WebP and JPEG 2000. Choose quality and output folders, preserve originals, and reveal converted files inside SEARCH-IN. Improved conversion cleanup and a smaller installer using the shared Microsoft .NET 10 Desktop Runtime. Missing prerequisites require your confirmation to download and install."
+  "latestVersion": "3.1.17",
+  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.17/SEARCH-IN-3.1.17-Setup.exe",
+  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.17",
+  "sha256": "B263ED1A1E970F50E6E2184F167E997BB0945C39FF9437546138AB5DFDE51ED3",
+  "installerSize": 37415421,
+  "releaseNotes": "SEARCH-IN 3.1.17: improved update detection and version comparison for standard and revision releases. Includes offline batch image conversion with 19 output formats, preserved originals and converted-file navigation inside SEARCH-IN. Existing settings and indexes are retained. Users on 3.1.16.1 should install this Setup manually once to restore future update checks."
 }

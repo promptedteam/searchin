@@ -10,9 +10,9 @@
 [![Downloads](https://img.shields.io/github/downloads/promptedteam/searchin/total?style=flat-square&color=fb923c)](https://github.com/promptedteam/searchin/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-37383c?style=flat-square)
 
-**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Portable.exe)**
+**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.17/SEARCH-IN-3.1.17-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.17/SEARCH-IN-3.1.17-Portable.exe)**
 
-[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.16.1)
+[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.17)
 
 <a href="https://github.com/promptedteam/searchin/stargazers"><img alt="Star SEARCH-IN on GitHub" src="https://img.shields.io/github/stars/promptedteam/searchin?style=for-the-badge&logo=github&label=STAR%20SEARCH-IN&color=20a464&labelColor=1b2430&cacheSeconds=300"></a>
 
@@ -38,7 +38,15 @@ Keep your folders and ongoing tasks in tabs. Search names, find words inside ind
 
 Smart Search needs a supported model and an index. Scans need readable text or OCR first. Protected, offline, and unsupported files may be unavailable. Advanced document layouts and individual preview formats have limits.
 
-## Version 3.1.16.1: Image Conversion
+## Version 3.1.17: Update Reliability
+
+- Improved detection and comparison of standard and revision releases.
+- Reliable update checks with three-part and four-part version numbers.
+- Retains offline image conversion, search, OCR, previews and workspace settings.
+
+**Upgrade note:** 3.1.16 users can use **Check for Updates**. Users on 3.1.16.1 should download and run the current Setup once to restore subsequent update checks. Existing settings and indexes are retained.
+
+## Offline Image Conversion
 
 Convert images directly from your file workspace. Select one or more images, then choose **Convert images** from the context menu or press **Ctrl+Alt+Shift+I**.
 
@@ -56,18 +64,18 @@ The multi-monitor Search Index, update-check, preview, local-data preservation a
 
 | Download | How to use it |
 | --- | --- |
-| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Setup.exe) | Recommended for installation and updates. Existing settings and indexes are retained. The app and shortcuts are named SEARCH-IN. Administrator approval may be required to replace a system-wide installation or install a missing Microsoft runtime. |
-| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. Portable extraction does not upgrade an installed copy, create shortcuts or change default apps. |
+| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.17/SEARCH-IN-3.1.17-Setup.exe) | Recommended for installation and updates. Existing settings and indexes are retained. The app and shortcuts are named SEARCH-IN. Administrator approval may be required to replace a system-wide installation or install a missing Microsoft runtime. |
+| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.17/SEARCH-IN-3.1.17-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. Portable extraction does not upgrade an installed copy, create shortcuts or change default apps. |
 
 Windows 10/11 x64. A compatible **Microsoft .NET 10 Desktop Runtime x64** is required and is no longer bundled. Setup reuses an installed runtime, or offers to download and install it with your confirmation if missing. Full document previews use Microsoft Edge WebView2. Missing prerequisites are selected by default and can be deselected; downloading them requires internet access. No AI model is downloaded during setup. For offline setup, install the Microsoft prerequisites first.
 
 For Portable, install the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) separately if needed. A Microsoft-signed WebView2 bootstrapper is included under `backend/Prerequisites`; run it explicitly if full previews need that component. Conversion itself runs offline after the required runtime is installed.
 
-The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SHA256SUMS.txt):
+The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.17/SHA256SUMS.txt):
 
 ```powershell
-Get-FileHash .\SEARCH-IN-3.1.16.1-Setup.exe -Algorithm SHA256
-Get-FileHash .\SEARCH-IN-3.1.16.1-Portable.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.17-Setup.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.17-Portable.exe -Algorithm SHA256
 ```
 
 Back up important settings before upgrading. Existing workspace records take precedence when combining indexes; previous settings and index snapshots are retained under `backend\Data\UpgradeBackup`. Use **Check for Updates** for supported installed versions, or download Setup manually. [Earlier releases](https://github.com/promptedteam/searchin/releases) remain available.
@@ -141,4 +149,4 @@ This repository contains public documentation, website assets, approved demonstr
 
 ---
 
-SEARCH-IN 3.1.16.1 · By promptedteam · Formerly LOCALOCR
+SEARCH-IN 3.1.17 · By promptedteam · Formerly LOCALOCR
