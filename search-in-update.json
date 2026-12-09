@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.1.15",
-  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.15/SEARCH-IN-3.1.15-Setup.exe",
-  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.15",
-  "sha256": "5FD55F1D18F86EE01C4DDF490C4E545FE804397CE5EEC5D01BF67633ECF5CA0D",
-  "installerSize": 63481413,
-  "releaseNotes": "SEARCH-IN 3.1.15: improved multi-monitor placement for Search Index and its settings. Reopening the indexer follows the launching main window and respects the display work area. Existing settings and index formats are unchanged."
+  "latestVersion": "3.1.16.1",
+  "installerUrl": "https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Setup.exe",
+  "downloadUrl": "https://github.com/promptedteam/searchin/releases/tag/3.1.16.1",
+  "sha256": "7D60575B2902144EDACCDADD842A3A26031B21F9F225D6B47D4AEBE418ADBF02",
+  "installerSize": 37407140,
+  "releaseNotes": "SEARCH-IN 3.1.16.1: new offline batch image conversion with 19 output formats including AVIF, JPEG XL, WebP and JPEG 2000. Choose quality and output folders, preserve originals, and reveal converted files inside SEARCH-IN. Improved conversion cleanup and a smaller installer using the shared Microsoft .NET 10 Desktop Runtime. Missing prerequisites require your confirmation to download and install."
 }

@@ -10,9 +10,9 @@
 [![Downloads](https://img.shields.io/github/downloads/promptedteam/searchin/total?style=flat-square&color=fb923c)](https://github.com/promptedteam/searchin/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-37383c?style=flat-square)
 
-**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.15/SEARCH-IN-3.1.15-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.15/SEARCH-IN-3.1.15-Portable.exe)**
+**[Download Setup](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Setup.exe)** · **[Download Portable EXE](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Portable.exe)**
 
-[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.15)
+[Website](https://searchin.pages.dev/) · [New walkthroughs](https://searchin.pages.dev/guides/) · [Release notes](https://github.com/promptedteam/searchin/releases/tag/3.1.16.1)
 
 <a href="https://github.com/promptedteam/searchin/stargazers"><img alt="Star SEARCH-IN on GitHub" src="https://img.shields.io/github/stars/promptedteam/searchin?style=for-the-badge&logo=github&label=STAR%20SEARCH-IN&color=20a464&labelColor=1b2430&cacheSeconds=300"></a>
 
@@ -32,37 +32,42 @@ Keep your folders and ongoing tasks in tabs. Search names, find words inside ind
 | **Search Index** | Manage local extraction, OCR, meaning search, locations, and activity in one reusable window. |
 | **Previews** | Inspect supported PDF, Word, spreadsheet, image, text, and other formats without losing your place. |
 | **Your workspace** | Tabs, favorites, multiple layouts, light/dark/system themes, and configurable actions. |
+| **Image conversion** | Batch-convert images offline to 19 output formats, including AVIF, JPEG XL, WebP and JPEG 2000. Choose quality and output folders while keeping originals unchanged. |
 | **Word to PDF** | Convert selected DOC / DOCX files using the included converter. Microsoft Word is required; no external script setup is needed. |
 | **Optional AI OCR** | Review the provider and files before confirming an upload. Provider charges and limits may apply. |
 
 Smart Search needs a supported model and an index. Scans need readable text or OCR first. Protected, offline, and unsupported files may be unavailable. Advanced document layouts and individual preview formats have limits.
 
-## Version 3.1.15
+## Version 3.1.16.1: Image Conversion
 
-Improved multi-monitor placement for Search Index and its settings. Existing settings and index formats are unchanged.
+Convert images directly from your file workspace. Select one or more images, then choose **Convert images** from the context menu or press **Ctrl+Alt+Shift+I**.
 
-- Search Index opens on the same display as the SEARCH-IN window that launched it.
-- Reopening the indexer follows the launching window across displays, with improved scaling and restoration behavior.
-- Popup placement respects the display work area and uses a compact size when the main window is minimized.
+- Export to PNG, JPEG, AVIF, WebP, JXL, TIFF, BMP, GIF, ICO, ICNS, J2K, JP2, JPF, PCD, PCX, PPM, PSD, PSB and TGA.
+- Import supported HEIC, HEIF and XCF images. These formats are input-only.
+- Choose an output folder and quality preset. Originals and existing output files are never overwritten.
+- Reveal the converted image inside SEARCH-IN, with the result selected and your search workspace preserved.
+- Improved temporary-workspace cleanup and a smaller installer using the shared Microsoft .NET runtime.
 
-Update-check, preview, offline installation, local-data preservation, and built-in Word-to-PDF improvements from previous releases are retained.
+Conversion runs locally and offline, without uploading images or downloading an AI model. Layered images are flattened; animated and multi-page inputs use their first stored frame or page. Limits: 256 files per batch, 256 MiB per input, 96 megapixels and 16,384 pixels per side. Some advanced encoders take longer. XCF masks and effects, legacy ICNS encodings and other format-specific features have limitations; PCD output is limited to 768 x 512 pixels.
 
-File-access reliability improvements for All Files are included. Document permissions remain unchanged.
+The multi-monitor Search Index, update-check, preview, local-data preservation and built-in Word-to-PDF improvements from previous releases are retained. File-access reliability improvements for All Files remain included; document permissions are unchanged.
 
 ## Setup Or Portable
 
 | Download | How to use it |
 | --- | --- |
-| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.15/SEARCH-IN-3.1.15-Setup.exe) | Recommended for installation and updates. The app and shortcuts are named SEARCH-IN. Administrator approval may be required to replace a system-wide installation. |
-| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.15/SEARCH-IN-3.1.15-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. Portable extraction does not upgrade an installed copy or create shortcuts. |
+| [**Setup EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Setup.exe) | Recommended for installation and updates. Existing settings and indexes are retained. The app and shortcuts are named SEARCH-IN. Administrator approval may be required to replace a system-wide installation or install a missing Microsoft runtime. |
+| [**Portable EXE**](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SEARCH-IN-3.1.16.1-Portable.exe) | Extract into a folder you choose, then run SEARCH-IN.exe inside it. Keep the backend files together. Portable extraction does not upgrade an installed copy, create shortcuts or change default apps. |
 
-Windows 10/11 x64, build 17763 or later. The backend includes its .NET runtime. Full previews use Microsoft Edge WebView2; Setup offers an optional background download, off by default. You can choose Enable full preview in the app later. Portable includes the Microsoft bootstrapper under backend/Prerequisites for explicit installation. Only this optional runtime download requires internet; the app itself installs offline.
+Windows 10/11 x64. A compatible **Microsoft .NET 10 Desktop Runtime x64** is required and is no longer bundled. Setup reuses an installed runtime, or offers to download and install it with your confirmation if missing. Full document previews use Microsoft Edge WebView2. Missing prerequisites are selected by default and can be deselected; downloading them requires internet access. No AI model is downloaded during setup. For offline setup, install the Microsoft prerequisites first.
 
-The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.15/SHA256SUMS.txt):
+For Portable, install the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) separately if needed. A Microsoft-signed WebView2 bootstrapper is included under `backend/Prerequisites`; run it explicitly if full previews need that component. Conversion itself runs offline after the required runtime is installed.
+
+The packages are not code-signed. Windows may show a SmartScreen or publisher warning. Confirm this promptedteam release and compare [SHA256SUMS.txt](https://github.com/promptedteam/searchin/releases/download/3.1.16.1/SHA256SUMS.txt):
 
 ```powershell
-Get-FileHash .\SEARCH-IN-3.1.15-Setup.exe -Algorithm SHA256
-Get-FileHash .\SEARCH-IN-3.1.15-Portable.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.16.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\SEARCH-IN-3.1.16.1-Portable.exe -Algorithm SHA256
 ```
 
 Back up important settings before upgrading. Existing workspace records take precedence when combining indexes; previous settings and index snapshots are retained under `backend\Data\UpgradeBackup`. Use **Check for Updates** for supported installed versions, or download Setup manually. [Earlier releases](https://github.com/promptedteam/searchin/releases) remain available.
@@ -73,7 +78,7 @@ If an earlier installation cannot check for updates, run the current Setup once 
 
 **Play all four videos directly here on GitHub.** Use full screen for the clearest application text. The recordings are silent; English captions and transcripts are available on the [tutorial website](https://searchin.pages.dev/guides/).
 
-These recordings use the real 3.1.9 interface, unchanged by later connection and installer fixes, and fictional everyday documents. They are paced demonstrations, not speed benchmarks. No cloud OCR request is made.
+These recordings demonstrate the earlier 3.1.9 interface using fictional everyday documents. Current appearance and features may differ; image conversion is new in 3.1.16.1 and is not shown in these recordings. They are paced demonstrations, not speed benchmarks. No cloud OCR request is made.
 
 <table>
 <tr>
@@ -128,12 +133,12 @@ https://github.com/user-attachments/assets/9099fad9-cd91-4f6c-830e-fa6d1c6ef23d
 
 ## Privacy And Distribution
 
-Local indexing, previews, and local meaning search operate on your PC. Cloud OCR sends files only after you confirm a run. No personal documents, databases, indexes, credentials, or downloaded models are bundled.
+Local indexing, previews, image conversion and local meaning search operate on your PC. Cloud OCR sends files only after you confirm a run. No personal documents, databases, indexes, credentials or downloaded models are bundled.
 
-This repository contains public documentation, website assets, approved demonstration media, and release metadata. **No application source code is uploaded here.** Setup and Portable binaries are release assets, not files committed to the main branch. Application and third-party notices remain included; this distribution description does not replace their license terms.
+This repository contains public documentation, website assets, approved demonstration media and release metadata. **No application source code is uploaded here.** Setup and Portable binaries are release assets, not files committed to the main branch. Application and third-party notices remain included; this distribution description does not replace their license terms.
 
 [Privacy](https://searchin.pages.dev/privacy/) · [Security](SECURITY.md) · [Help and feedback](https://github.com/promptedteam/searchin/issues)
 
 ---
 
-SEARCH-IN 3.1.15 · By promptedteam · Formerly LOCALOCR
+SEARCH-IN 3.1.16.1 · By promptedteam · Formerly LOCALOCR
